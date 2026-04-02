@@ -1,0 +1,6 @@
+@CargoVerse.Backend_HostAddress = http://localhost:5127
+
+GET {{CargoVerse.Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
