@@ -28,5 +28,12 @@ namespace CargoVerse.Backend.Controllers
         {
             return _clientService.Create(clientDTO);
         }
+
+        [HttpDelete]
+        [Route("{id}")]
+        public Task<bool> Delete([FromRoute] int id)
+        {
+            return _clientService.Remove(id);
+        }
     }
 }

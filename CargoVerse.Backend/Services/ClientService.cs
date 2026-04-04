@@ -35,5 +35,13 @@ namespace CargoVerse.Backend.Services
         {
             return Task.FromResult(_context.Clients.ToList());
         }
+
+        public Task<bool> Remove(int id)
+        {
+            _context.Clients.Remove(_context.Clients.FirstOrDefault(x => x.Id == id));
+            _context.SaveChanges();
+
+            return Task.FromResult(true);
+        }
     }
 }

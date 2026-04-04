@@ -7,7 +7,7 @@ namespace CargoVerse.Backend.Persistance
     {
         public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options)
         {
-            //options.Ud
+            Database.Migrate();
         }
         public DbSet<ClientModel> Clients { get; set; }
     }

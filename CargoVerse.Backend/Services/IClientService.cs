@@ -7,5 +7,6 @@ namespace CargoVerse.Backend.Services
     {
         public Task<List<ClientModel>> GetAll();
         public Task<ClientModel> Create(ClientCreateDTO clientDTO);
+        public Task<bool> Remove(int id);
     }
 }
